@@ -54,4 +54,4 @@ Essentially, convert considerations into a floating point number (or some other 
 The region should know if you're within the region or not.
 
 An example from military simulation:
-![https://imgur.com/n2nu73t](https://imgur.com/n2nu73t)
+https://imgur.com/n2nu73t
