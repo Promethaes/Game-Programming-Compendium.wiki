@@ -1,7 +1,26 @@
 # The Basics of AI
 Notes from [this GDC talk](https://www.youtube.com/watch?v=IvK0ZlNoxjw&ab_channel=GDC)
-As with all things in software development, we want to try our best to think abstractly about the problems we face at each different stage of development. To summarize briefly, AI like any other system, should be built off of single-purpose loosely-coupled modules intended for future reuse and refactoring. Here are some data structures:
+As with all things in software development, we want to try our best to think abstractly about the problems we face at each different stage of development. To summarize briefly, AI like any other system, should be built off of single-purpose loosely-coupled modules intended for future reuse and refactoring. 
 
+There are four main sections to AI programming
+- Blackboard
+- Sensors
+- Deciders
+- Actors
+
+# Blackboard
+This is essentially the component that holds all the state info. Every time a sensor reports an object being sensed, it is written to the blackboard for later use.
+
+# Sensors
+Your eyes and ears, basically letting the blackboard know when the entity has seen the player for example.
+
+# Deciders
+These are the components that will make decisions based on the events fired from the blackboard. Eg. enemy is alerted to the player, decider will choose a certain set of actions, otherwise if they don't see the player a different set of actions is chosen.
+
+# Actors
+These are the components that will actually do something tangible or visible to the player. For example, moving would be considered an action, or shooting, or running away, etc.
+
+Here are some data structures:
 ### As a quick note
 Since this is an abstract system, a lot of these types have default starter function prototypes such as:
 - Init
