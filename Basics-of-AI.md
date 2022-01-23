@@ -54,4 +54,4 @@ Essentially, convert considerations into a floating point number (or some other 
 The region should know if you're within the region or not.
 
 An example from military simulation:
-![](https://imgur.com/n2nu73t)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/n2nu73t" data-context="false" ><a href="//imgur.com/a/n2nu73t"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
