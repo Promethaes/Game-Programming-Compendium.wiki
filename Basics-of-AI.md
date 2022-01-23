@@ -55,3 +55,6 @@ The region should know if you're within the region or not.
 
 An example from military simulation:
 https://imgur.com/n2nu73t
+
+Notes from this image:
+- Veto, prevent all other considerations from operating
