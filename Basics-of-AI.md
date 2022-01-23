@@ -62,3 +62,5 @@ Notes from this image:
 # Implementation Details
 - Polymorphism is king here, make things as abstracted as possible. Focus on decoupling and single responsibility.
 - Factories handle reading XML (or some serialized data) and creates the object of the appropriate type. Can have constructors, which are just objects that know how to properly create eg. a consideration.
+
+Code examples can be found at https://github.com/virtual-world-framework/mars-game
