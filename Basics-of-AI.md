@@ -84,7 +84,7 @@ Notes from this image:
 
 Code examples can be found at https://github.com/virtual-world-framework/mars-game
 
-#My Implementation
+# My Implementation
 So, this part will probably need to be updated a lot considering that at the time of writing this, I'm about to start working with my AI system on a fully fledged project.
 
 In summary, I created an event handler and custom events (all of which have unity events to directly plugin to) that uses polymorphism for the highest level of modularity I could muster. 
