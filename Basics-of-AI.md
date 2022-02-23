@@ -83,3 +83,14 @@ Notes from this image:
 - Factories handle reading XML (or some serialized data) and creates the object of the appropriate type. Can have constructors, which are just objects that know how to properly create eg. a consideration.
 
 Code examples can be found at https://github.com/virtual-world-framework/mars-game
+
+#My Implementation
+So, this part will probably need to be updated a lot considering that at the time of writing this, I'm about to start working with my AI system on a fully fledged project.
+
+In summary, I created an event handler and custom events (all of which have unity events to directly plugin to) that uses polymorphism for the highest level of modularity I could muster. 
+- AI_Blackboard is the brain, it searches through all of the possible decisions it can make and tries to make those decisions (there is no weight factor for decisions yet).
+- AI_Decision contains the criteria required to make an AI_Action, the criteria being AI_Sensors being triggered. It has a list of actions to perform of those conditions are met.
+- AI_Sensor is your trigger volume or distance check, etc. Whatever you want to trigger the decision to happen
+- AI_Action is the actual action that the AI will take. This can be walking, attacking, fleeing, etc.
+
+I think I would change the decisions so that they actually have weights and do more research into behavior trees. Perhaps a behavior tree editor is next on the list, but this system is more than enough to achieve decent complexity levels for AI while not having to write that much code, so I'm proud!
