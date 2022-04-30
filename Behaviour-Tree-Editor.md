@@ -33,3 +33,5 @@ As I've never made any editor windows before, I've looked in to some resources:
 [Brackey's Intro to Editor Windows](https://www.youtube.com/watch?v=491TSNwXTIg&t=3s&ab_channel=Brackeys)
 
 Apparently there's a [UI Builder](https://docs.unity3d.com/Manual/UIBuilder.html) similar to Scene Builder from JavaFX and Windows Forms. I just went down a rabbit hole learning how to use it, and I'm unsure if its too much for my needs but I'm running with it.
+
+I've managed to find a tutorial on [exactly what I was looking for.](https://www.youtube.com/watch?v=nKpM98I7PeM&ab_channel=TheKiwiCoder) I'm going to follow it and make changes where I see fit. This implementation uses UIBuilder as well, so its good to know that I was on the right track.
