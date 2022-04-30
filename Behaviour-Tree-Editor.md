@@ -29,7 +29,7 @@ Common implementations of these systems include having a global Blackboard to st
 Something mentioned in much of AI is the idea of probabilistic outcomes. This is, in accordance with other practices, all in favour for adding more life to the AI. Some nodes of the behaviour tree may use animation curves in order to map their priority or weighted inputs to 0 or 1. It is important to note that a balance should be found between realistic behaviour and predictability, which can probably be achieved with a combination of fuzzy logic gates and sequencers.
 
 #Editor Windows
-As I've never made any editor windows before, I've looked in to some videos:
+As I've never made any editor windows before, I've looked in to some resources:
 [Brackey's Intro to Editor Windows](https://www.youtube.com/watch?v=491TSNwXTIg&t=3s&ab_channel=Brackeys)
 
-Apparently there's a [UI Builder](https://docs.unity3d.com/Manual/UIBuilder.html) similar to Scene Builder from JavaFX and Windows Forms??
+Apparently there's a [UI Builder](https://docs.unity3d.com/Manual/UIBuilder.html) similar to Scene Builder from JavaFX and Windows Forms. I just went down a rabbit hole learning how to use it, and I'm unsure if its too much for my needs but I'm running with it.
